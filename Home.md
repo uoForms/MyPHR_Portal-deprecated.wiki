@@ -1,1 +1,4 @@
-Welcome to the MyPHR_Portal wiki!
+```
+npm intall
+npm start
+```
