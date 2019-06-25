@@ -23,3 +23,4 @@ To:
 }
 
 ```
+run "npm run build" again, and then "firebase deploy"
