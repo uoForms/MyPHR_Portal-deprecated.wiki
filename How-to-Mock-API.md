@@ -5,6 +5,8 @@
 
 * For example, from endpoint https://5cdc6232069eb30014202d8e.mockapi.io/profile, you can get all the three profile data as a JSON array, while from https://5cdc6232069eb30014202d8e.mockapi.io/profile/1, you can get the JSON object of client 1's profile. 
 
+![image1](https://user-images.githubusercontent.com/48326397/60552833-6c0e1800-9cfe-11e9-8b00-28087b19a9f0.png)
+
 * Here is the function of fetching profile data from this mock endpoint:
 
 ```javascript
