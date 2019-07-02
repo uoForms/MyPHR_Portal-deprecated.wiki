@@ -3,7 +3,7 @@
 * [Application Introduction](https://github.com/uoForms/MyPHR_Portal/wiki/Application-Introduction)
 * [Launch APP](https://github.com/uoForms/MyPHR_Portal/wiki/Launch-app)
 * [Deploy on Firebase](https://github.com/uoForms/MyPHR_Portal/wiki/Deploy-on-Firebase)
-
+* [Getting Started RESTful](https://github.com/uoForms/MyPHR_Portal/wiki/Getting-Started-RESTful-API)
 **Documentation** 
 * [How to Mock API](https://github.com/uoForms/MyPHR_Portal/wiki/How-to-Mock-API)
 * [React Private Route Component](https://github.com/uoForms/MyPHR_Portal/wiki/React-private-route-component)
