@@ -1,5 +1,6 @@
 **MyPHR_Portal Introduction**
 
+**Getting Started** 
 * [Application Introduction](https://github.com/uoForms/MyPHR_Portal/wiki/Application-Introduction)
 * [Launch APP](https://github.com/uoForms/MyPHR_Portal/wiki/Launch-app)
 * [Deploy on Firebase](https://github.com/uoForms/MyPHR_Portal/wiki/Deploy-on-Firebase)
