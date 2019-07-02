@@ -3,7 +3,9 @@
 1. MockAPI: https://www.mockapi.io/
 2. MockAPI documentation: https://www.mockapi.io/docs
 
-* Data fetch:
+* For example, from endpoint https://5cdc6232069eb30014202d8e.mockapi.io/profile, you can get all the three profile data as a JSON array, while from https://5cdc6232069eb30014202d8e.mockapi.io/profile/1, you can get the JSON object of client 1's profile. 
+
+* Here is the function of fetching profile data from this mock endpoint:
 
 ```javascript
 function getClient(client_id) {
