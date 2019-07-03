@@ -1,5 +1,5 @@
 * This is the repository for MyPHR_Portal. 
-* Visit the app on this link: [MyPHR_Portal](https://myphr-portal.firebaseapp.com)
+* Visit the app on this link: [MyPHR_Portal](https://myphr-portal.web.app)
 * You can use one of the following accounts to login: 
 1. username:111, password:pwd1
 2. username:112, password:pwd2
