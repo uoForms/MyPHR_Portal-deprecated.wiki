@@ -11,3 +11,12 @@
 npm intall
 npm start
 ```
+
+* Tip: If you face this problem when trying to run the app: 
+```
+throw er; // Unhandled 'error' event
+```
+Try this command to fix it: 
+```
+unset HOST
+```
