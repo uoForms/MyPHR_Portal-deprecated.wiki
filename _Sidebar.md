@@ -12,4 +12,5 @@
 * [React Google OAuth](https://github.com/uoForms/MyPHR_Portal/wiki/React-Google-OAuth)
 * [React Private Route Component](https://github.com/uoForms/MyPHR_Portal/wiki/React-private-route-component)
 * [Convert Date Type](https://github.com/uoForms/MyPHR_Portal/wiki/Convert-Date-Type)
+* [Form Auto Complete](https://github.com/uoForms/MyPHR_Portal/wiki/Auto-Complete)
 * [FHIR UML](https://github.com/uoForms/MyPHR_Portal/wiki/FHIR-UML)
