@@ -9,7 +9,7 @@ const responseGoogle = response => {
 * In render: 
 ```javascript
 <GoogleLogin
-            clientId="92030295018-lak1o3rjblql7mb6cj2ofl21ruf8po58.apps.googleusercontent.com"
+            clientId=YOUR_CLIENT_ID
             render={renderProps => (
               <button
                 onClick={renderProps.onClick}
