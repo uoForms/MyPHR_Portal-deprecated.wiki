@@ -24,3 +24,4 @@ const responseGoogle = response => {
             cookiePolicy={"single_host_origin"}
           />
 ```
+* https://medium.com/@alexanderleon/implement-social-authentication-with-react-restful-api-9b44f4714fa
